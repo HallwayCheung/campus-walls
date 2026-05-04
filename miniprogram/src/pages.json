@@ -1,0 +1,41 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "工作台", "navigationStyle": "custom" } },
+    { "path": "pages/posts/index", "style": { "navigationBarTitleText": "帖子", "navigationStyle": "custom" } },
+    { "path": "pages/posts/detail", "style": { "navigationBarTitleText": "帖子详情", "navigationStyle": "custom" } },
+    { "path": "pages/posts/form", "style": { "navigationBarTitleText": "发布帖子", "navigationStyle": "custom" } },
+    { "path": "pages/tasks/index", "style": { "navigationBarTitleText": "任务", "navigationStyle": "custom" } },
+    { "path": "pages/tasks/detail", "style": { "navigationBarTitleText": "任务详情", "navigationStyle": "custom" } },
+    { "path": "pages/tasks/form", "style": { "navigationBarTitleText": "发布任务", "navigationStyle": "custom" } },
+    { "path": "pages/events/index", "style": { "navigationBarTitleText": "校园活动", "navigationStyle": "custom" } },
+    { "path": "pages/events/detail", "style": { "navigationBarTitleText": "活动详情", "navigationStyle": "custom" } },
+    { "path": "pages/collections/index", "style": { "navigationBarTitleText": "我的收藏", "navigationStyle": "custom" } },
+    { "path": "pages/notifications/index", "style": { "navigationBarTitleText": "消息通知", "navigationStyle": "custom" } },
+    { "path": "pages/points/index", "style": { "navigationBarTitleText": "我的积分", "navigationStyle": "custom" } },
+    { "path": "pages/profile/index", "style": { "navigationBarTitleText": "个人中心", "navigationStyle": "custom" } },
+    { "path": "pages/users/index", "style": { "navigationBarTitleText": "查找用户", "navigationStyle": "custom" } },
+    { "path": "pages/reports/index", "style": { "navigationBarTitleText": "举报管理", "navigationStyle": "custom" } },
+    { "path": "pages/login/index", "style": { "navigationBarTitleText": "登录", "navigationStyle": "custom" } },
+    { "path": "pages/register/index", "style": { "navigationBarTitleText": "注册", "navigationStyle": "custom" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#1a1a2e",
+    "backgroundColor": "#f5f3ef",
+    "app-plus": {
+      "background": "#f5f3ef"
+    }
+  },
+  "tabBar": {
+    "color": "#b0b0ba",
+    "selectedColor": "#c9a227",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页", "iconPath": "static/tab-home.png", "selectedIconPath": "static/tab-home-active.png" },
+      { "pagePath": "pages/posts/index", "text": "帖子", "iconPath": "static/tab-post.png", "selectedIconPath": "static/tab-post-active.png" },
+      { "pagePath": "pages/tasks/index", "text": "任务", "iconPath": "static/tab-task.png", "selectedIconPath": "static/tab-task-active.png" },
+      { "pagePath": "pages/profile/index", "text": "我的", "iconPath": "static/tab-user.png", "selectedIconPath": "static/tab-user-active.png" }
+    ]
+  }
+}
